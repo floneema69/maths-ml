@@ -25,7 +25,7 @@ maths-ml/
 ├── README.md
 ├── src/
 │   └── maths_ml/
-│       ├── __init__.py
+│       ├── images/
 │       ├── jour01_vecteurs.py
 │       ├── jour02_matrices.py
 │       ├── jour03_regression.py
@@ -33,11 +33,10 @@ maths-ml/
 │       ├── jour05_stats.py
 │       └── projet_california.py
 └── tests/
-    ├── test_jour01.py
+    ├── test_jour01_vecteurs.py
     ├── test_jour02.py
     ├── test_jour03.py
-    ├── test_jour04.py
-    └── test_jour05.py
+    └── test_jour04.py
 ```
 
 ## Installation
@@ -74,14 +73,42 @@ Le repo suit Git Flow :
 
 ## Avancement
 
-- [ ] Jour 1 : vecteurs et similarité
-- [ ] Jour 2 : matrices et couche dense
-- [ ] Jour 3 : régression linéaire et descente de gradient
-- [ ] Jour 4 : probabilités et softmax
-- [ ] Jour 5 : statistiques et standardisation
-- [ ] Projet California Housing
+- [X] Jour 1 : vecteurs et similarité
+- [X] Jour 2 : matrices et couche dense
+- [X] Jour 3 : régression linéaire et descente de gradient
+- [X] Jour 4 : probabilités et softmax
+- [X] Jour 5 : statistiques et standardisation
+- [X] Projet California Housing
 
+## Projet California Housing
 
+La régression linéaire entraînée avec ma propre descente de gradient, sur des données standardisées, puis comparée à celle de scikit-learn. La carte ci-dessous montre que le revenu médian (`MedInc`) est la variable la plus liée au prix des maisons (`MedHouseVal`).
+
+![Matrice des corrélations du dataset California Housing](src/maths_ml/images/carte_correlations.png)
+
+## Ce que j'ai appris
+
+Chaque journée se termine par une question. Mes réponses :
+
+**Jour 1.** Pourquoi des colonnes d'unités différentes (euros, kilos) posent problème dans un calcul de distance ?
+
+Parce que les échelles de valeurs sont trop différentes : une grande unité (comme le prix en milliers d'euros) va écraser les plus petites (comme le poids en kilos) dans le calcul, faussant ainsi les résultats.
+
+**Jour 2.** Pourquoi une activation non linéaire est indispensable dans un réseau de neurones ?
+
+_À rédiger_
+
+**Jour 3.** Pourquoi met-on l'erreur au carré plutôt que de prendre sa valeur absolue ?
+
+_À rédiger_
+
+**Jour 4.** Pourquoi un test fiable à 99 % peut donner un résultat positif peu fiable quand la maladie est rare ?
+
+_À rédiger_
+
+**Jour 5.** Pourquoi calcule-t-on la moyenne et l'écart-type sur le jeu d'entraînement seulement ?
+
+_À rédiger_
 
 ## Ressources
 
