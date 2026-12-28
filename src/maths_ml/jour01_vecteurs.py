@@ -13,6 +13,8 @@ def norme(a: list[float]) -> float:
     return math.sqrt(produit_scalaire(a, a))
 
 def distance(a: list[float], b: list[float]) -> float:
+    if len(a) != len(b):
+        raise ValueError("Les listes doivent avoir la même taille.")
     return norme([x - y for x, y in zip(a, b)])
 
 def similarite_cosinus(a: list[float], b: list[float]) -> float:
