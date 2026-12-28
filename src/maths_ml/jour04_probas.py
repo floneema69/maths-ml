@@ -48,6 +48,11 @@ def softmax(z: np.ndarray) -> np.ndarray:
     return exp_z / np.sum(exp_z, axis=-1, keepdims=True)
 
 
+def softmax_temperature(z: np.ndarray, temperature: float) -> np.ndarray:
+    """Applique le softmax après avoir divisé les scores par la température."""
+    return softmax(z / temperature)
+
+
 def entropie_croisee(probas: np.ndarray, classe_vraie: int) -> float:
     """Calcule la perte d'entropie croisée pour une prédiction."""
     return float(-np.log(probas[classe_vraie] + 1e-12))
